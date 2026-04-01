@@ -221,12 +221,12 @@ function Typewriter({ words }: { words: string[] }) {
   }, [text, deleting, idx, words]);
 
   return (
-    <span style={{ color: "#00f0c8" }}>
+    <span style={{ color: "rgb(var(--c1))" }}>
       {text}
       {/* 闪烁光标 */}
       <span
         className="animate-pulse"
-        style={{ color: "#00f0c8", marginLeft: 2 }}
+        style={{ color: "rgb(var(--c1))", marginLeft: 2 }}
       >
         |
       </span>
@@ -702,7 +702,7 @@ export function Hero() {
                     color: "rgba(255,255,255,0.5)",
                   }}
                 >
-                  <span style={{ color: "#00f0c8" }}>
+                  <span style={{ color: "rgb(var(--c1))" }}>
                     {t.icon}
                   </span>
                   {t.label}
