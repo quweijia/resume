@@ -1,0 +1,63 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+
+@import 'tw-animate-css';
+
+html {
+  scroll-behavior: smooth;
+  background: #05050a;
+}
+
+body {
+  background: #05050a;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #05050a; }
+::-webkit-scrollbar-thumb { background: rgba(0,240,200,0.18); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,240,200,0.35); }
+
+/* Selection */
+::selection { background: rgba(0,240,200,0.18); color: #f0f4f8; }
+
+/* Light section selection */
+.light-section ::selection { background: rgba(124,111,247,0.2); color: #0c0b18; }
+
+/* Inputs */
+input::placeholder, textarea::placeholder { color: rgba(255,255,255,0.22); }
+textarea { cursor: text; }
+input { cursor: text; }
+
+@media (min-width: 768px) {
+  body { cursor: none; }
+  a, button { cursor: none; }
+}
+
+* { box-sizing: border-box; }
+
+/* Section transition shadows for alternating bg */
+section + section {
+  position: relative;
+}
+
+/* Glassmorphism nav button hover — 深色模式专用 */
+.nav-dark .nav-glass-btn:hover {
+  color: rgba(255, 255, 255, 0.9) !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    0 0 16px rgba(255, 255, 255, 0.06) !important;
+}
+
+/* 浅色模式专用 */
+.nav-light .nav-glass-btn:hover {
+  color: rgba(0, 0, 0, 0.75) !important;
+  background: rgba(0, 0, 0, 0.05) !important;
+  border-color: rgba(0, 0, 0, 0.14) !important;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08) !important;
+}
